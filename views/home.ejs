@@ -1,8 +1,8 @@
 <%- include('./partials/head') %>
 <body>
-
+     <%- include('./partials/nav') %>
     <% if (user) { %>
-        <h1>Welcome to the app, <%= user.username %></h1>
+        <h1>Welcome to the open House!, <%= user.username %></h1>
         <form action="/auth/signout?_method=DELETE" method="POST">
             <button type="submit">Sign Out</button>
         </form>

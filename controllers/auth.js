@@ -15,7 +15,7 @@ const signUp = async (req, res) => {
     const userInDatabase = await User.findOne({ username: req.body.username })
     
     if (userInDatabase) {
-        return res.send('Username already taken')
+        return res.render('error.ejs',{message: "username already taken"})
     }
     
     if (req.body.password !== req.body.confirmPassword) {
